@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HBD Lyntang! ✨</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    <div class="container active" id="page1">
+      <h1>Halo, Lyntang... ✨</h1>
+      <p>Ada sesuatu yang mau aku tunjukin. Mau lihat?</p>
+      <div class="btn-group">
+        <button class="btn-yes" onclick="nextPage('page2')">MAU!</button>
+        <button class="btn-no" id="noBtn">Enggak</button>
+      </div>
+    </div>
+
+    <div class="container" id="page2">
+      <h1>Siipp! 🎉</h1>
+      <p>Tunggu ya, aku siapin dulu halamannya buat kamu...</p>
+      <button class="btn-primary" onclick="nextPage('page3')">Lanjut</button>
+    </div>
+
+    <div class="container" id="page3">
+      <h1>Ada pesan buat kamu...</h1>
+      <div class="envelope-wrapper" onclick="nextPage('page4')">
+        <div class="envelope">
+          <div class="heart"></div>
+        </div>
+        <p class="tap-hint">Klik amplopnya untuk buka</p>
+      </div>
+    </div>
+
+    <div class="container" id="page4">
+      <h1 class="title-final">Happy Birthday, Lyntang! 🎂</h1>
+
+      <div class="photo-gallery">
+        <div class="photo-item">
+          <img src="foto1.jpeg" alt="Lyntang 1" />
+        </div>
+        <div class="photo-item">
+          <img src="foto2.jpeg" alt="Lyntang 2" />
+        </div>
+        <div class="photo-item">
+          <img src="foto3.jpeg" alt="Lyntang 3" />
+        </div>
+      </div>
+
+      <div class="message-box">
+        <p id="romanticMessage">
+          Selamat ulang tahun, Lyntang! ❤️ <br /><br />
+          Hari ini adalah hari yang spesial buat lu, dan gua senang banget bisa
+          jadi salah satu orang yang ikut merayakannya (walaupun lewat website
+          sederhana ini). <br /><br />
+          Makasih ya sudah jadi orang yang selalu asik diajak ngobrol, yang
+          selalu dengerin cerita gue, dan yang bikin hari-hari gue jadi lebih
+          berwarna belakangan ini. Meskipun kita berdua belum punya status yang
+          "gimana-gimana", tapi jujur kehadiran lu itu berarti banget buat gue.
+          <br /><br />
+          Gue harap di usia lu yang baru ini, lu makin bahagia, makin sukses,
+          dan tetap jadi Lyntang yang gue kenal—yang selalu bisa bikin suasana
+          jadi beda. Semoga apa yang lu semogakan segera terwujud dan segala
+          urusan lu bisa dilancarkan. <br /><br />
+          Happy birthday, Lyntang! Tetap di sini ya... ✨
+        </p>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn-secondary" onclick="restart()">Ulangi</button>
+        <button class="btn-primary" onclick="copyMessage()">Salin Pesan</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
